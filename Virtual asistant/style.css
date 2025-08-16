@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: column;
+}
+
+#logo{
+    width: 20vw;
+}
+
+h1{
+    color: white;
+    font-family: "Protest Guerilla", sans-serif;
+     background: linear-gradient(to right,
+                #7953cd 20%,
+                #00affa 30%,
+                #0190cd 70%,
+                #764ada 80%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-fill-color: transparent;
+        background-size: 500% auto;
+        animation: textShine 5s ease-in-out infinite alternate;
+    }
+
+    @keyframes textShine {
+        0% {
+            background-position: 0% 50%;
+        }
+
+        100% {
+            background-position: 100% 50%;
+        }
+    }
+    
+
+#name{
+    color: rgba(172, 25, 217, 0.654);
+    font-size: 50px;
+}
+
+#title{
+    color: rgba(172, 25, 217, 0.654);
+    font-size: 50px;
+}
+
+#voice{
+    width: 18vw;
+     pointer-events: none;
+     display: none;
+}
+
+video::-webkit-media-controls {
+    display: none !important;
+}
+
+video::-webkit-media-controls-enclosure {
+    display: none !important;
+}
+
+video::-webkit-media-controls-panel {
+    display: none !important;
+}
+
+#btn{
+    width: 30%;
+    background: linear-gradient(to right, rgb(21,145,207), rgb(201,41,116));
+    color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 2px 2px 10px rgb(21, 145, 207), 2px 2px 10px rgb(201, 41, 116);
+    transition: all 0.3s ease-in-out;
+}
+
+#btn:hover{
+    box-shadow: 2px 2px 20px rgb(21, 145, 207), 2px 2px 20px rgb(201, 41, 116), 2px 2px 20px rgb(21, 145, 207), 2px 2px 10px rgb(201, 41, 116);
+    letter-spacing: 2px;
+}
+
+@media (max-width: 800px) {
+    #btn{
+        width: 50%;
+    }
+    #logo{
+        width: 30vw;
+    }
+}
+
+@media (max-width: 600px) {
+    #btn{
+        width: 70%;
+    }
+    #logo{
+        width: 40vw;
+    }
+    h1{
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    #voice{
+        width: 43vw;
+    }
+}
+
+@media (max-width: 400px) {
+    #btn{
+        width: 90%;
+    }
+    #logo{
+        width: 50vw;
+    }
+    h1{
+        font-size: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+       #voice{
+        width: 60vw;
+    }
+}
